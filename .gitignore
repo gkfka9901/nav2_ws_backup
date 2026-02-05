@@ -1,0 +1,26 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Python cache files
+*.pyc
+__pycache__/
+
+# colcon metadata
+*.egg-info
+*.egg
+
+# OS/Editor files
+.DS_Store
+*.swp
+*.swo
+
+# VSCode
+.vscode/browse.vc.db*
+.vscode/ipch/
+.vscode/*.log
+src/.vscode/
+
+# colcon
+*.log
